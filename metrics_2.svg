@@ -197,20 +197,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 124mb of code in 9187 edited files across 213 commits</small>
+                <small>estimation from 125mb of code in 9307 edited files across 216 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="361.7864534521633" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="361.7864534521633" y="0" width="70.83360908892904" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="432.6200625410923" y="0" width="8.859399517320849" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="441.47946205841316" y="0" width="8.396382886098808" height="8" fill="#008000"/>
-                    <rect mask="url(#languages-bar)" x="449.875844944512" y="0" width="4.439566074008158" height="8" fill="#0000ff"/>
-                    <rect mask="url(#languages-bar)" x="454.31541101852014" y="0" width="3.8266663210304364" height="8" fill="#4b0082"/>
-                    <rect mask="url(#languages-bar)" x="458.14207733955055" y="0" width="1.3351352543143105" height="8" fill="#ee82ee"/>
-                    <rect mask="url(#languages-bar)" x="459.47721259386486" y="0" width="0.5227874061350861" height="8" fill="#162221"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="360.92825971665394" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="360.92825971665394" y="0" width="70.66558466733007" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="431.593844383984" y="0" width="9.854109093419078" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="441.4479534774031" y="0" width="8.42356362632369" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="449.8715171037268" y="0" width="4.429034978228483" height="8" fill="#0000ff"/>
+                    <rect mask="url(#languages-bar)" x="454.3005520819553" y="0" width="3.8459324363966845" height="8" fill="#4b0082"/>
+                    <rect mask="url(#languages-bar)" x="458.14648451835194" y="0" width="1.3319681796480896" height="8" fill="#ee82ee"/>
+                    <rect mask="url(#languages-bar)" x="459.478452698" y="0" width="0.5215473019999884" height="8" fill="#162221"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -234,8 +234,8 @@
                                 TSX
                             </div>
                             <small>
-                                <div>13.4k lines</div>
-                                <div>417 kB</div>
+                                <div>14.8k lines</div>
+                                <div>465 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -285,7 +285,7 @@
                             </div>
                             <small>
                                 <div>14.8k lines</div>
-                                <div>395 kB</div>
+                                <div>397 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -296,8 +296,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>5.67k lines</div>
-                                <div>180 kB</div>
+                                <div>5.71k lines</div>
+                                <div>181 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -317,7 +317,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 14 Dec 2026, 12:47:29 (timezone Asia/Dubai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 15 Dec 2026, 18:51:06 (timezone Asia/Dubai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
